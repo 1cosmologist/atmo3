@@ -207,7 +207,7 @@ class Atmosphere:
 
             Defaults to ``None`` (zero mean).
         nsub : int, optional
-            Sub-stream length for the parallel RNG.  Defaults to
+            Maximum random block length, capped at ``2**20``. Defaults to
             ``1024**3``.
         """
         

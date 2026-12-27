@@ -51,7 +51,7 @@ class Cube:
         seed : int, optional
             Random seed. Defaults to 123456789.
         nsub : int, optional
-            Number of subsamples for random number generation. Defaults to 1024**3.
+            Maximum random block length, capped at 2**20. Defaults to 1024**3.
         """
         self.N          = N
         self.Lbox       = Lbox # in m
